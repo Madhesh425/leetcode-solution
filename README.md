@@ -19,6 +19,7 @@
 | [0066-plus-one](https://github.com/Madhesh425/leetcode-solution/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Madhesh425/leetcode-solution/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/Madhesh425/leetcode-solution/tree/master/0070-climbing-stairs) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Madhesh425/leetcode-solution/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0633-sum-of-square-numbers](https://github.com/Madhesh425/leetcode-solution/tree/master/0633-sum-of-square-numbers) |
 ## Recursion
 |  |
@@ -41,6 +42,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Madhesh425/leetcode-solution/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Madhesh425/leetcode-solution/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/Madhesh425/leetcode-solution/tree/master/0066-plus-one) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Madhesh425/leetcode-solution/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0198-house-robber](https://github.com/Madhesh425/leetcode-solution/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/Madhesh425/leetcode-solution/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Madhesh425/leetcode-solution/tree/master/0347-top-k-frequent-elements) |
@@ -113,6 +115,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Madhesh425/leetcode-solution/tree/master/0020-valid-parentheses) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Madhesh425/leetcode-solution/tree/master/0150-evaluate-reverse-polish-notation) |
 ## Bracket Sequences
 |  |
 | ------- |
