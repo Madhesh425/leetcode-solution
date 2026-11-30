@@ -42,6 +42,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Madhesh425/leetcode-solution/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Madhesh425/leetcode-solution/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/Madhesh425/leetcode-solution/tree/master/0066-plus-one) |
+| [0118-pascals-triangle](https://github.com/Madhesh425/leetcode-solution/tree/master/0118-pascals-triangle) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Madhesh425/leetcode-solution/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0198-house-robber](https://github.com/Madhesh425/leetcode-solution/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/Madhesh425/leetcode-solution/tree/master/0322-coin-change) |
@@ -170,6 +171,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Madhesh425/leetcode-solution/tree/master/0005-longest-palindromic-substring) |
 | [0070-climbing-stairs](https://github.com/Madhesh425/leetcode-solution/tree/master/0070-climbing-stairs) |
+| [0118-pascals-triangle](https://github.com/Madhesh425/leetcode-solution/tree/master/0118-pascals-triangle) |
 | [0198-house-robber](https://github.com/Madhesh425/leetcode-solution/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/Madhesh425/leetcode-solution/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Madhesh425/leetcode-solution/tree/master/0416-partition-equal-subset-sum) |
