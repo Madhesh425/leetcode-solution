@@ -46,6 +46,7 @@
 | [0118-pascals-triangle](https://github.com/Madhesh425/leetcode-solution/tree/master/0118-pascals-triangle) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Madhesh425/leetcode-solution/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0198-house-robber](https://github.com/Madhesh425/leetcode-solution/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/Madhesh425/leetcode-solution/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/Madhesh425/leetcode-solution/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Madhesh425/leetcode-solution/tree/master/0347-top-k-frequent-elements) |
 | [0416-partition-equal-subset-sum](https://github.com/Madhesh425/leetcode-solution/tree/master/0416-partition-equal-subset-sum) |
@@ -191,11 +192,13 @@
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/Madhesh425/leetcode-solution/tree/master/0101-symmetric-tree) |
+| [0200-number-of-islands](https://github.com/Madhesh425/leetcode-solution/tree/master/0200-number-of-islands) |
 | [0543-diameter-of-binary-tree](https://github.com/Madhesh425/leetcode-solution/tree/master/0543-diameter-of-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/Madhesh425/leetcode-solution/tree/master/0101-symmetric-tree) |
+| [0200-number-of-islands](https://github.com/Madhesh425/leetcode-solution/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/Madhesh425/leetcode-solution/tree/master/0322-coin-change) |
 ## Binary Tree
 |  |
@@ -239,4 +242,12 @@
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/Madhesh425/leetcode-solution/tree/master/0543-diameter-of-binary-tree) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/Madhesh425/leetcode-solution/tree/master/0200-number-of-islands) |
+## Matrix
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/Madhesh425/leetcode-solution/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
