@@ -22,6 +22,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/Madhesh425/leetcode-solution/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0343-integer-break](https://github.com/Madhesh425/leetcode-solution/tree/master/0343-integer-break) |
 | [0633-sum-of-square-numbers](https://github.com/Madhesh425/leetcode-solution/tree/master/0633-sum-of-square-numbers) |
+| [0781-rabbits-in-forest](https://github.com/Madhesh425/leetcode-solution/tree/master/0781-rabbits-in-forest) |
 ## Recursion
 |  |
 | ------- |
@@ -50,6 +51,7 @@
 | [0322-coin-change](https://github.com/Madhesh425/leetcode-solution/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Madhesh425/leetcode-solution/tree/master/0347-top-k-frequent-elements) |
 | [0416-partition-equal-subset-sum](https://github.com/Madhesh425/leetcode-solution/tree/master/0416-partition-equal-subset-sum) |
+| [0781-rabbits-in-forest](https://github.com/Madhesh425/leetcode-solution/tree/master/0781-rabbits-in-forest) |
 | [1514-path-with-maximum-probability](https://github.com/Madhesh425/leetcode-solution/tree/master/1514-path-with-maximum-probability) |
 | [1901-find-a-peak-element-ii](https://github.com/Madhesh425/leetcode-solution/tree/master/1901-find-a-peak-element-ii) |
 ## Hash Table
@@ -60,6 +62,7 @@
 | [0013-roman-to-integer](https://github.com/Madhesh425/leetcode-solution/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Madhesh425/leetcode-solution/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0347-top-k-frequent-elements](https://github.com/Madhesh425/leetcode-solution/tree/master/0347-top-k-frequent-elements) |
+| [0781-rabbits-in-forest](https://github.com/Madhesh425/leetcode-solution/tree/master/0781-rabbits-in-forest) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -217,6 +220,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Madhesh425/leetcode-solution/tree/master/0011-container-with-most-water) |
+| [0781-rabbits-in-forest](https://github.com/Madhesh425/leetcode-solution/tree/master/0781-rabbits-in-forest) |
 ## Knapsack Problem
 |  |
 | ------- |
