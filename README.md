@@ -51,6 +51,7 @@
 | [0347-top-k-frequent-elements](https://github.com/Madhesh425/leetcode-solution/tree/master/0347-top-k-frequent-elements) |
 | [0416-partition-equal-subset-sum](https://github.com/Madhesh425/leetcode-solution/tree/master/0416-partition-equal-subset-sum) |
 | [1514-path-with-maximum-probability](https://github.com/Madhesh425/leetcode-solution/tree/master/1514-path-with-maximum-probability) |
+| [1901-find-a-peak-element-ii](https://github.com/Madhesh425/leetcode-solution/tree/master/1901-find-a-peak-element-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -112,6 +113,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Madhesh425/leetcode-solution/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Madhesh425/leetcode-solution/tree/master/0035-search-insert-position) |
 | [0633-sum-of-square-numbers](https://github.com/Madhesh425/leetcode-solution/tree/master/0633-sum-of-square-numbers) |
+| [1901-find-a-peak-element-ii](https://github.com/Madhesh425/leetcode-solution/tree/master/1901-find-a-peak-element-ii) |
 ## Trie
 |  |
 | ------- |
@@ -252,6 +254,7 @@
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Madhesh425/leetcode-solution/tree/master/0200-number-of-islands) |
+| [1901-find-a-peak-element-ii](https://github.com/Madhesh425/leetcode-solution/tree/master/1901-find-a-peak-element-ii) |
 ## Graph Theory
 |  |
 | ------- |
