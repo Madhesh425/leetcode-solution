@@ -184,10 +184,12 @@
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/Madhesh425/leetcode-solution/tree/master/0101-symmetric-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/Madhesh425/leetcode-solution/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/Madhesh425/leetcode-solution/tree/master/0101-symmetric-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/Madhesh425/leetcode-solution/tree/master/0543-diameter-of-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -197,6 +199,7 @@
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/Madhesh425/leetcode-solution/tree/master/0101-symmetric-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/Madhesh425/leetcode-solution/tree/master/0543-diameter-of-binary-tree) |
 ## Manacher
 |  |
 | ------- |
@@ -230,4 +233,8 @@
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/Madhesh425/leetcode-solution/tree/master/0232-implement-queue-using-stacks) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/Madhesh425/leetcode-solution/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
