@@ -44,6 +44,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Madhesh425/leetcode-solution/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Madhesh425/leetcode-solution/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/Madhesh425/leetcode-solution/tree/master/0066-plus-one) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Madhesh425/leetcode-solution/tree/master/0084-largest-rectangle-in-histogram) |
 | [0118-pascals-triangle](https://github.com/Madhesh425/leetcode-solution/tree/master/0118-pascals-triangle) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Madhesh425/leetcode-solution/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0198-house-robber](https://github.com/Madhesh425/leetcode-solution/tree/master/0198-house-robber) |
@@ -125,6 +126,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Madhesh425/leetcode-solution/tree/master/0020-valid-parentheses) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Madhesh425/leetcode-solution/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Madhesh425/leetcode-solution/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0232-implement-queue-using-stacks](https://github.com/Madhesh425/leetcode-solution/tree/master/0232-implement-queue-using-stacks) |
 ## Bracket Sequences
@@ -271,4 +273,12 @@
 |  |
 | ------- |
 | [1514-path-with-maximum-probability](https://github.com/Madhesh425/leetcode-solution/tree/master/1514-path-with-maximum-probability) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Madhesh425/leetcode-solution/tree/master/0084-largest-rectangle-in-histogram) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Madhesh425/leetcode-solution/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
