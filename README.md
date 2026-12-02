@@ -46,6 +46,7 @@
 | [0066-plus-one](https://github.com/Madhesh425/leetcode-solution/tree/master/0066-plus-one) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Madhesh425/leetcode-solution/tree/master/0084-largest-rectangle-in-histogram) |
 | [0118-pascals-triangle](https://github.com/Madhesh425/leetcode-solution/tree/master/0118-pascals-triangle) |
+| [0139-word-break](https://github.com/Madhesh425/leetcode-solution/tree/master/0139-word-break) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Madhesh425/leetcode-solution/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0198-house-robber](https://github.com/Madhesh425/leetcode-solution/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Madhesh425/leetcode-solution/tree/master/0200-number-of-islands) |
@@ -63,6 +64,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/Madhesh425/leetcode-solution/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/Madhesh425/leetcode-solution/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Madhesh425/leetcode-solution/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0139-word-break](https://github.com/Madhesh425/leetcode-solution/tree/master/0139-word-break) |
 | [0347-top-k-frequent-elements](https://github.com/Madhesh425/leetcode-solution/tree/master/0347-top-k-frequent-elements) |
 | [0781-rabbits-in-forest](https://github.com/Madhesh425/leetcode-solution/tree/master/0781-rabbits-in-forest) |
 ## Divide and Conquer
@@ -107,6 +109,7 @@
 | [0020-valid-parentheses](https://github.com/Madhesh425/leetcode-solution/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Madhesh425/leetcode-solution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0067-add-binary](https://github.com/Madhesh425/leetcode-solution/tree/master/0067-add-binary) |
+| [0139-word-break](https://github.com/Madhesh425/leetcode-solution/tree/master/0139-word-break) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Madhesh425/leetcode-solution/tree/master/0345-reverse-vowels-of-a-string) |
 ## Sliding Window
 |  |
@@ -124,6 +127,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Madhesh425/leetcode-solution/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/Madhesh425/leetcode-solution/tree/master/0139-word-break) |
 ## Stack
 |  |
 | ------- |
@@ -189,6 +193,7 @@
 | [0005-longest-palindromic-substring](https://github.com/Madhesh425/leetcode-solution/tree/master/0005-longest-palindromic-substring) |
 | [0070-climbing-stairs](https://github.com/Madhesh425/leetcode-solution/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/Madhesh425/leetcode-solution/tree/master/0118-pascals-triangle) |
+| [0139-word-break](https://github.com/Madhesh425/leetcode-solution/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/Madhesh425/leetcode-solution/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/Madhesh425/leetcode-solution/tree/master/0322-coin-change) |
 | [0343-integer-break](https://github.com/Madhesh425/leetcode-solution/tree/master/0343-integer-break) |
@@ -197,6 +202,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Madhesh425/leetcode-solution/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/Madhesh425/leetcode-solution/tree/master/0139-word-break) |
 ## Tree
 |  |
 | ------- |
@@ -286,4 +292,8 @@
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Madhesh425/leetcode-solution/tree/master/0084-largest-rectangle-in-histogram) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Madhesh425/leetcode-solution/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
